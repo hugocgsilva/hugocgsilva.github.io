@@ -2908,18 +2908,7 @@
   }
 
 
-  function trackEvent(name, parameters = {}) {
-
-    if (
-      analyticsStarted &&
-      typeof gtag === "function"
-    ) {
-
-      gtag("event", name, parameters);
-
-    }
-
-  }
+  
 
 
   function calculateInvestment(track = false) {
@@ -3510,31 +3499,7 @@
 
 <!-- GOOGLE ANALYTICS - EVENTOS -->
 
-<script>
 
-  document.addEventListener("click", function(event) {
-
-    const link = event.target.closest("a");
-
-    if (!link) return;
-
-    const eventName = link.dataset.track;
-
-    if (!eventName) return;
-
-    trackEvent(eventName, {
-
-      event_category: "investment_page",
-
-      event_label: link.textContent.trim(),
-
-      page_location: window.location.href
-
-    });
-
-  });
-
-</script>
 
 </body>
 
