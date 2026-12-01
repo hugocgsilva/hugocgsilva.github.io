@@ -3,27 +3,20 @@
 <html lang="pt-PT">
 
 <head>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- FAVICON -->
-
-  <link rel="icon" href="/favicon.ico" type="image/x-icon">
-  <link rel="shortcut icon" href="/favicon.ico">
-
-  <!-- SEO PRINCIPAL -->
+  <!-- SEO -->
 
   <title>Casas e Apartamentos à Venda em Vila do Conde | Hugo Silva</title>
 
-  <meta name="description" content="Conheça os apartamentos, moradias e oportunidades imobiliárias em Vila do Conde, Póvoa de Varzim e Grande Porto. Consulte os imóveis disponíveis com Hugo Silva, consultor iad Portugal.">
+  <meta name="description" content="Conheça os apartamentos, moradias e oportunidades imobiliárias em Vila do Conde, Póvoa de Varzim e Grande Porto. Pesquise por preço, tipologia e modalidade de negócio. Consulte fotografias e vídeos dos imóveis.">
 
   <meta name="author" content="Hugo Silva">
   <meta name="robots" content="index, follow, max-image-preview:large">
 
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
   <link rel="canonical" href="https://hugocgsilva.github.io/imoveis.html">
-
-  <!-- IDIOMAS -->
 
   <link rel="alternate" hreflang="pt-PT" href="https://hugocgsilva.github.io/imoveis.html">
   <link rel="alternate" hreflang="en" href="https://hugocgsilva.github.io/en/properties.html">
@@ -34,41 +27,20 @@
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Imóveis à Venda em Vila do Conde | Hugo Silva">
-  <meta property="og:description" content="Conheça os imóveis em comercialização e encontre oportunidades para viver ou investir em Vila do Conde e Grande Porto.">
+  <meta property="og:description" content="Apartamentos, moradias e oportunidades de investimento. Conheça os imóveis através de fotografias, vídeos e fichas individuais.">
   <meta property="og:url" content="https://hugocgsilva.github.io/imoveis.html">
   <meta property="og:site_name" content="Hugo Silva | iad Portugal">
   <meta property="og:locale" content="pt_PT">
-
   <meta property="og:image" content="https://hugocgsilva.github.io/assets/images/imoveis/moradia-t5-caxinas/4.png">
 
   <!-- TWITTER / X -->
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Imóveis à Venda em Vila do Conde">
-  <meta name="twitter:description" content="Apartamentos, moradias e oportunidades imobiliárias com Hugo Silva, consultor iad Portugal.">
+  <meta name="twitter:description" content="Conheça a carteira de imóveis de Hugo Silva, consultor imobiliário iad Portugal.">
   <meta name="twitter:image" content="https://hugocgsilva.github.io/assets/images/imoveis/moradia-t5-caxinas/4.png">
 
-  <!-- CSS DO WEBSITE -->
-
   <link rel="stylesheet" href="assets/css/style.css">
-
-  <!-- GOOGLE ANALYTICS -->
-
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0TQ9LZE13V"></script>
-
-  <script>
-
-    window.dataLayer = window.dataLayer || [];
-
-    function gtag() {
-      dataLayer.push(arguments);
-    }
-
-    gtag("js", new Date());
-
-    gtag("config", "G-0TQ9LZE13V");
-
-  </script>
 
   <!-- DADOS ESTRUTURADOS -->
 
@@ -81,7 +53,7 @@
         "@id": "https://hugocgsilva.github.io/imoveis.html#webpage",
         "url": "https://hugocgsilva.github.io/imoveis.html",
         "name": "Imóveis à venda em Vila do Conde",
-        "description": "Seleção de apartamentos, moradias e oportunidades imobiliárias em comercialização.",
+        "description": "Carteira de apartamentos, moradias e oportunidades imobiliárias.",
         "inLanguage": "pt-PT",
         "mainEntity": {
           "@id": "https://hugocgsilva.github.io/imoveis.html#lista-imoveis"
@@ -124,20 +96,20 @@
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Conjunto imobiliário com vista sobre o Rio Ave",
-            "url": "https://hugocgsilva.github.io/imoveis/conjunto-imobiliario-rio-ave.html"
-          },
-          {
-            "@type": "ListItem",
-            "position": 4,
-            "name": "T1 junto ao Aqueduto - Fração 126981026-3",
+            "name": "T1 Aqueduto - Fração 3",
             "url": "https://hugocgsilva.github.io/imoveis/t1-aqueduto-fracao-3.html"
           },
           {
             "@type": "ListItem",
-            "position": 5,
-            "name": "T1 junto ao Aqueduto - Fração 126981026-4",
+            "position": 4,
+            "name": "T1 Aqueduto - Fração 4",
             "url": "https://hugocgsilva.github.io/imoveis/t1-aqueduto-fracao-4.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Conjunto imobiliário Rio Ave",
+            "url": "https://hugocgsilva.github.io/imoveis/conjunto-imobiliario-rio-ave.html"
           }
         ]
       },
@@ -162,151 +134,325 @@
   }
   </script>
 
-  <!-- ESTILOS ESPECÍFICOS -->
+  <!-- GOOGLE ANALYTICS MEDIANTE CONSENTIMENTO -->
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag(){
+      window.dataLayer.push(arguments);
+    }
+
+    const measurementId = "G-0TQ9LZE13V";
+
+    let analyticsStarted = false;
+    let analyticsLoaded = false;
+
+    window["ga-disable-" + measurementId] = true;
+
+    function enableAnalytics(){
+
+      window["ga-disable-" + measurementId] = false;
+      analyticsStarted = true;
+
+      if(analyticsLoaded)return;
+
+      analyticsLoaded = true;
+
+      gtag("js",new Date());
+
+      gtag("config",measurementId,{
+        allow_google_signals:false,
+        allow_ad_personalization_signals:false
+      });
+
+      const script = document.createElement("script");
+
+      script.async = true;
+
+      script.src =
+        "https://www.googletagmanager.com/gtag/js?id=" +
+        measurementId;
+
+      document.head.appendChild(script);
+    }
+
+    function trackEvent(name,parameters={}){
+      if(!analyticsStarted)return;
+      gtag("event",name,parameters);
+    }
+
+    try{
+      if(localStorage.getItem("hs_analytics_consent")==="accepted"){
+        enableAnalytics();
+      }
+    }catch(error){}
+  </script>
+
+  <!-- ESTILOS -->
 
   <style>
 
-    html {
-      scroll-behavior: smooth;
+    html{
+      scroll-behavior:smooth;
     }
 
-    #carteira-imoveis {
-      scroll-margin-top: 120px;
+    [hidden]{
+      display:none!important;
     }
 
-    .property-card {
-      display: flex;
-      flex-direction: column;
+    section[id]{
+      scroll-margin-top:120px;
     }
 
-    .property-card[hidden] {
-      display: none !important;
+    .property-grid{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:24px;
     }
 
-    .property-card-image {
-      margin-bottom: 14px;
-      overflow: hidden;
-      border-radius: 14px;
-      border: 1px solid var(--line, #e2dbcf);
-      background: #ffffff;
-      padding: 10px;
+    .property-card{
+      display:flex;
+      flex-direction:column;
+      min-width:0;
     }
 
-    .property-card-image img {
-      width: 100%;
-      aspect-ratio: 5/4;
-      object-fit: cover;
-      border-radius: 12px;
-      display: block;
+    .property-card-image{
+      position:relative;
+      margin-bottom:16px;
+      overflow:hidden;
+      border-radius:14px;
+      background:#f2f4f7;
+      aspect-ratio:4/3;
     }
 
-    .property-card .actions {
-      margin-top: auto;
-      padding-top: 15px;
+    .property-card-image>a:first-child{
+      display:block;
+      width:100%;
+      height:100%;
     }
 
-    .property-price {
-      font-size: 1.65rem;
-      font-weight: 700;
-      margin: 12px 0 18px;
-      color: var(--accent, #14233b);
+    .property-card-image img{
+      display:block;
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:transform .25s ease;
     }
 
-    .property-location {
-      font-size: .85rem;
-      font-weight: 600;
-      color: var(--muted, #5e6673);
-      text-transform: uppercase;
-      letter-spacing: .04em;
+    .property-card-image:hover img{
+      transform:scale(1.035);
     }
 
-    .property-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin: 10px 0 16px;
+    .property-card .actions{
+      margin-top:auto;
+      padding-top:16px;
     }
 
-    .property-tag {
-      border: 1px solid #d7dce3;
-      padding: 5px 10px;
-      border-radius: 6px;
-      font-size: .82rem;
+    .property-price{
+      font-size:1.75rem;
+      font-weight:700;
+      color:var(--accent,#14233b);
+      margin:15px 0;
     }
 
-    .property-filters {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr auto;
-      gap: 18px;
-      align-items: end;
-      padding: 24px;
-      margin-bottom: 25px;
-      background: #fff;
-      color: #1d2430;
-      border: 1px solid #e2dbcf;
-      border-radius: 16px;
+    .property-location{
+      display:block;
+      font-size:.8rem;
+      color:var(--muted,#5e6673);
+      font-weight:600;
+      text-transform:uppercase;
+      letter-spacing:.04em;
     }
 
-    .filter-field {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
+    .property-tags{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      margin:12px 0 16px;
     }
 
-    .filter-field label {
-      font-weight: 600;
-      font-size: .9rem;
+    .property-tag{
+      border:1px solid #d7dce3;
+      padding:5px 9px;
+      border-radius:6px;
+      font-size:.78rem;
     }
 
-    .filter-field select {
-      width: 100%;
-      min-height: 48px;
-      padding: 10px;
-      border: 1px solid #d7dce3;
-      border-radius: 8px;
-      background: white;
-      color: #1d2430;
-      font: inherit;
+    .property-status{
+      display:inline-block;
+      width:fit-content;
+      padding:6px 10px;
+      background:#edf4fa;
+      color:#14233b;
+      border-radius:6px;
+      font-size:.76rem;
+      font-weight:600;
+      margin:10px 0;
     }
 
-    .results-counter {
-      margin: 0 0 22px;
-      font-size: .95rem;
-      color: var(--muted, #5e6673);
+    .property-media{
+      position:absolute;
+      bottom:12px;
+      left:12px;
+      max-width:calc(100% - 24px);
+      background:rgba(15,23,42,.88);
+      color:#fff;
+      padding:8px 12px;
+      border-radius:7px;
+      font-size:.76rem;
+      text-decoration:none;
     }
 
-    .empty-results {
-      padding: 30px;
-      background: #fff;
-      border: 1px solid #e2dbcf;
-      border-radius: 16px;
-      text-align: center;
+    .property-reference{
+      font-size:.8rem;
+      color:var(--muted,#5e6673);
     }
 
-    .empty-results[hidden] {
-      display: none;
+    .property-filters{
+      padding:24px;
+      margin-bottom:24px;
+      background:#fff;
+      color:#14233b;
+      border:1px solid #dfe4e9;
+      border-radius:16px;
     }
 
-    .property-note {
-      font-size: .85rem;
-      line-height: 1.6;
-      margin-top: 25px;
-      color: var(--muted, #5e6673);
+    .filter-grid{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:18px;
     }
 
-    @media (max-width: 900px) {
+    .filter-field label{
+      display:block;
+      font-weight:600;
+      font-size:.87rem;
+      margin-bottom:8px;
+    }
 
-      .property-filters {
-        grid-template-columns: 1fr 1fr;
+    .filter-field select{
+      box-sizing:border-box;
+      width:100%;
+      min-height:46px;
+      border:1px solid #cbd5e1;
+      border-radius:8px;
+      padding:10px;
+      background:#fff;
+      color:#14233b;
+      font:inherit;
+    }
+
+    .filter-field select:focus{
+      outline:2px solid #008acb;
+      outline-offset:2px;
+    }
+
+    .filter-bottom{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:16px;
+      flex-wrap:wrap;
+      margin-top:20px;
+    }
+
+    .filter-checkbox{
+      display:flex;
+      gap:10px;
+      align-items:center;
+      cursor:pointer;
+      font-size:.9rem;
+    }
+
+    .filter-checkbox input{
+      width:18px;
+      height:18px;
+      accent-color:#008acb;
+    }
+
+    .results-counter{
+      margin:0 0 22px;
+      font-size:.95rem;
+      font-weight:600;
+    }
+
+    .empty-results{
+      padding:30px;
+      background:#fff;
+      color:#14233b;
+      border:1px solid #dfe4e9;
+      border-radius:16px;
+      text-align:center;
+    }
+
+    .property-note{
+      font-size:.85rem;
+      line-height:1.7;
+      margin-top:25px;
+      color:var(--muted,#5e6673);
+    }
+
+    .cookie-notice{
+      position:fixed;
+      bottom:18px;
+      left:18px;
+      right:18px;
+      max-width:720px;
+      padding:22px;
+      background:#fff;
+      color:#14233b;
+      border:1px solid #dfe4e9;
+      border-radius:14px;
+      box-shadow:0 8px 30px rgba(0,0,0,.12);
+      z-index:999;
+    }
+
+    .cookie-notice p{
+      font-size:.9rem;
+      line-height:1.6;
+    }
+
+    .privacy-button{
+      border:0;
+      background:none;
+      padding:0;
+      color:inherit;
+      text-decoration:underline;
+      cursor:pointer;
+      font:inherit;
+    }
+
+    @media(max-width:980px){
+
+      .property-grid,
+      .filter-grid{
+        grid-template-columns:repeat(2,minmax(0,1fr));
       }
 
     }
 
-    @media (max-width: 580px) {
+    @media(max-width:600px){
 
-      .property-filters {
-        grid-template-columns: 1fr;
-        padding: 18px;
+      .property-grid,
+      .filter-grid{
+        grid-template-columns:1fr;
+      }
+
+      .property-filters{
+        padding:18px;
+      }
+
+    }
+
+    @media(prefers-reduced-motion:reduce){
+
+      html{
+        scroll-behavior:auto;
+      }
+
+      .property-card-image img{
+        transition:none;
       }
 
     }
@@ -323,24 +469,18 @@
 
   <div class="container header-inner">
 
-    <a class="brand-iad"
-       href="index.html"
+    <a class="brand-iad" href="index.html"
        aria-label="Hugo Silva - Consultor Imobiliário iad Portugal">
 
       <div class="brand-iad-logo-box">
-
-        <img
-          src="assets/images/brand/iad-real-estate-blue.png"
-          alt="iad Real Estate Portugal">
-
+        <img src="assets/images/brand/iad-real-estate-blue.png"
+             alt="iad Real Estate Portugal">
       </div>
 
       <div class="brand-iad-copy">
-
         <strong>Hugo Silva</strong>
         <small>Consultor Imobiliário Independente</small>
         <span>iad Portugal</span>
-
       </div>
 
     </a>
@@ -348,21 +488,13 @@
     <nav class="main-nav" aria-label="Menu principal">
 
       <a href="index.html">Início</a>
-
       <a href="imoveis.html" aria-current="page">Imóveis</a>
-
       <a href="servicos.html">Serviços</a>
-
       <a href="analise-imovel.html">Análise ao Imóvel</a>
-
       <a href="comprar-em-portugal.html">Comprar em Portugal</a>
-
       <a href="viver-em-vila-do-conde.html">Viver em Vila do Conde</a>
-
       <a href="investimento.html">Investimento</a>
-
       <a href="sobre.html">Sobre Mim</a>
-
       <a href="contactos.html">Contactos</a>
 
     </nav>
@@ -372,10 +504,8 @@
       <div class="lang-switch" aria-label="Idiomas">
 
         <a href="imoveis.html" aria-current="page">PT</a>
-
-        <a href="en/properties.html" lang="en" hreflang="en">EN</a>
-
-        <a href="fr/biens.html" lang="fr" hreflang="fr">FR</a>
+        <a href="en/properties.html" lang="en">EN</a>
+        <a href="fr/biens.html" lang="fr">FR</a>
 
       </div>
 
@@ -395,7 +525,7 @@
 
 <main>
 
-  <!-- APRESENTAÇÃO PRINCIPAL -->
+  <!-- APRESENTAÇÃO -->
 
   <section class="hero">
 
@@ -403,38 +533,40 @@
 
       <div class="hero-copy">
 
-        <span class="kicker">
-          Imóveis | iad Portugal
-        </span>
+        <span class="kicker">Imóveis | iad Portugal</span>
 
-        <h1>
-          Casas e apartamentos à venda em Vila do Conde
-        </h1>
+        <h1>Casas e apartamentos à venda em Vila do Conde</h1>
 
         <p class="lead">
 
-          Conheça a minha seleção de imóveis em
-          comercialização e descubra oportunidades
-          para viver ou investir em Vila do Conde,
+          Conheça a minha seleção de imóveis e descubra
+          oportunidades para viver ou investir em Vila do Conde,
           Póvoa de Varzim e Grande Porto.
 
         </p>
 
         <p>
 
-          Encontre apartamentos, moradias e ativos
-          imobiliários com diferentes características,
-          enquadramentos comerciais e potenciais
-          de utilização.
+          Consulte as características, fotografias, vídeos
+          e condições comerciais de cada imóvel.
+
+          Utilize os filtros para encontrar oportunidades
+          ajustadas às suas necessidades e orçamento.
 
         </p>
 
         <div class="actions">
 
-          <a class="btn primary"
-             href="#carteira-imoveis">
-
+          <a class="btn primary" href="#carteira-imoveis">
             Consultar imóveis
+          </a>
+
+          <a class="btn secondary"
+             href="#carteira-imoveis"
+             id="show-video-properties"
+             data-track="portfolio_media_view">
+
+            Imóveis com vídeo
 
           </a>
 
@@ -446,16 +578,6 @@
 
           </a>
 
-          <a class="btn secondary"
-             href="https://wa.me/351926691685"
-             target="_blank"
-             rel="noopener noreferrer"
-             data-track="whatsapp_contact">
-
-            Falar por WhatsApp
-
-          </a>
-
         </div>
 
       </div>
@@ -464,7 +586,7 @@
 
   </section>
 
-  <!-- CARTEIRA DE IMÓVEIS -->
+  <!-- CARTEIRA -->
 
   <section class="section section-soft" id="carteira-imoveis">
 
@@ -472,20 +594,14 @@
 
       <div class="section-heading section-heading-wide">
 
-        <span class="kicker">
-          Seleção atual
-        </span>
+        <span class="kicker">Seleção de imóveis</span>
 
-        <h2>
-          Imóveis em comercialização
-        </h2>
+        <h2>Encontre o seu próximo imóvel</h2>
 
         <p class="muted">
 
-          Consulte as características de cada imóvel,
-          selecione as oportunidades que correspondem
-          aos seus objetivos e solicite informações
-          adicionais ou uma visita.
+          Pesquise por tipo de imóvel, tipologia,
+          orçamento e modalidade de negócio.
 
         </p>
 
@@ -493,80 +609,124 @@
 
       <!-- FILTROS -->
 
-      <div class="property-filters" id="property-filters">
+      <div class="property-filters" id="property-filters" hidden>
 
-        <div class="filter-field">
+        <div class="filter-grid">
 
-          <label for="filter-type">
-            Tipo de imóvel
-          </label>
+          <div class="filter-field">
 
-          <select id="filter-type">
+            <label for="filter-type">Tipo de imóvel</label>
 
-            <option value="all">Todos os imóveis</option>
+            <select id="filter-type">
 
-            <option value="apartamento">Apartamento</option>
+              <option value="all">Todos os imóveis</option>
+              <option value="apartamento">Apartamento</option>
+              <option value="moradia">Moradia</option>
+              <option value="investimento">Conjunto imobiliário</option>
 
-            <option value="moradia">Moradia</option>
+            </select>
 
-            <option value="investimento">Conjunto imobiliário</option>
+          </div>
 
-          </select>
+          <div class="filter-field">
+
+            <label for="filter-typology">Tipologia</label>
+
+            <select id="filter-typology">
+
+              <option value="all">Todas as tipologias</option>
+              <option value="T1">T1</option>
+              <option value="T2">T2 registado</option>
+              <option value="T5">T5</option>
+              <option value="conjunto">Conjunto imobiliário</option>
+
+            </select>
+
+          </div>
+
+          <div class="filter-field">
+
+            <label for="filter-price">Preço máximo</label>
+
+            <select id="filter-price">
+
+              <option value="all">Sem limite</option>
+              <option value="245000">Até 245.000 €</option>
+              <option value="250000">Até 250.000 €</option>
+              <option value="300000">Até 300.000 €</option>
+              <option value="400000">Até 400.000 €</option>
+              <option value="500000">Até 500.000 €</option>
+              <option value="750000">Até 750.000 €</option>
+              <option value="1000000">Até 1.000.000 €</option>
+
+            </select>
+
+          </div>
+
+          <div class="filter-field">
+
+            <label for="filter-mode">Modalidade de negócio</label>
+
+            <select id="filter-mode">
+
+              <option value="all">Todas as modalidades</option>
+              <option value="venda">Venda</option>
+              <option value="cedencia">Cedência de posição</option>
+
+            </select>
+
+          </div>
+
+          <div class="filter-field">
+
+            <label for="filter-sort">Ordenar por</label>
+
+            <select id="filter-sort">
+
+              <option value="default">Imóveis em destaque</option>
+              <option value="price-asc">Preço crescente</option>
+              <option value="price-desc">Preço decrescente</option>
+
+            </select>
+
+          </div>
+
+          <div class="filter-field">
+
+            <label for="filter-media">Conteúdo disponível</label>
+
+            <select id="filter-media">
+
+              <option value="all">Todos os imóveis</option>
+              <option value="video">Com vídeo</option>
+              <option value="reformulacao">Com proposta de reformulação</option>
+              <option value="simulador">Com simulador de reabilitação</option>
+
+            </select>
+
+          </div>
 
         </div>
 
-        <div class="filter-field">
+        <div class="filter-bottom">
 
-          <label for="filter-price">
-            Preço máximo
+          <label class="filter-checkbox">
+
+            <input type="checkbox" id="filter-video">
+
+            Apenas imóveis com vídeo
+
           </label>
 
-          <select id="filter-price">
+          <button type="button"
+                  class="btn secondary"
+                  id="reset-filters">
 
-            <option value="all">Sem limite</option>
+            Limpar filtros
 
-            <option value="250000">Até 250.000 €</option>
-
-            <option value="300000">Até 300.000 €</option>
-
-            <option value="400000">Até 400.000 €</option>
-
-            <option value="500000">Até 500.000 €</option>
-
-            <option value="750000">Até 750.000 €</option>
-
-            <option value="1000000">Até 1.000.000 €</option>
-
-          </select>
+          </button>
 
         </div>
-
-        <div class="filter-field">
-
-          <label for="filter-sort">
-            Ordenar por
-          </label>
-
-          <select id="filter-sort">
-
-            <option value="default">Ordem original</option>
-
-            <option value="price-asc">Preço crescente</option>
-
-            <option value="price-desc">Preço decrescente</option>
-
-          </select>
-
-        </div>
-
-        <button
-          class="btn secondary"
-          type="button"
-          id="reset-filters">
-
-          Limpar filtros
-
-        </button>
 
       </div>
 
@@ -580,38 +740,52 @@
 
       <!-- LISTAGEM -->
 
-      <div class="grid-3" id="property-grid">
+      <div class="property-grid" id="property-grid">
 
-        <!-- IMÓVEL 1 -->
+        <!-- APARTAMENTO COM TERRAÇO -->
 
         <article class="card property-card"
                  data-type="apartamento"
-                 data-price="249500"
+                 data-typology="T2"
+                 data-price="245000"
+                 data-mode="venda"
+                 data-video="true"
+                 data-media="video reformulacao"
                  data-order="1">
 
           <div class="property-card-image">
 
-            <a href="imoveis/apartamento-terraco-vila-do-conde-1037470.html">
+            <a href="imoveis/apartamento-terraco-vila-do-conde-1037470.html"
+               data-track="property_view"
+               data-property="1037470">
 
-              <img
-                src="https://images.iadportugal.pt/property/broadcast/2026/10/01/01a0f6fd97362994d13fb36ad776cd50.jpg?format=jpeg&amp;width=1200"
-                alt="Apartamento com terraço de 12 metros quadrados em Vila do Conde"
-                loading="lazy"
-                decoding="async">
+              <img src="https://images.iadportugal.pt/property/broadcast/2026/10/01/01a0f6fd97362994d13fb36ad776cd50.jpg?format=jpeg&amp;width=1200"
+                   alt="Apartamento com terraço em Vila do Conde"
+                   loading="lazy"
+                   decoding="async">
+
+            </a>
+
+            <a class="property-media"
+               href="imoveis/apartamento-terraco-vila-do-conde-1037470.html#videos"
+               data-track="property_video_section"
+               data-property="1037470">
+
+              &#9654; 2 vídeos disponíveis
 
             </a>
 
           </div>
 
-          <span class="property-location">
+          <span class="property-location">Vila do Conde</span>
 
-            Vila do Conde
-
-          </span>
+          <span class="property-status">Venda</span>
 
           <h3>
 
-            <a href="imoveis/apartamento-terraco-vila-do-conde-1037470.html">
+            <a href="imoveis/apartamento-terraco-vila-do-conde-1037470.html"
+               data-track="property_view"
+               data-property="1037470">
 
               Apartamento com terraço em Vila do Conde
 
@@ -619,47 +793,59 @@
 
           </h3>
 
+          <p class="property-price">245.000 €</p>
+
           <div class="property-tags">
 
             <span class="property-tag">T2 registado</span>
-
             <span class="property-tag">3 quartos atuais</span>
-
             <span class="property-tag">Terraço 12 m²</span>
+            <span class="property-tag">Classe E</span>
 
           </div>
 
-          <p class="muted">
+          <p>
 
-            T2 registado, atualmente com três quartos.
-            Terraço de 12 m², situado no 3.º andar,
+            Apartamento com terraço, exposição solar
+            nascente/poente, situado no terceiro andar,
             sem elevador e sem garagem.
 
           </p>
 
-          <p class="property-price">
+          <p>
 
-            249.500 €
+            Inclui um vídeo de apresentação do imóvel
+            e uma proposta ilustrativa de reformulação.
 
           </p>
+
+          <p class="property-reference">Ref. 1037470</p>
 
           <div class="actions">
 
             <a class="btn primary"
                href="imoveis/apartamento-terraco-vila-do-conde-1037470.html"
                data-track="property_view"
-               data-property="apartamento-1037470">
+               data-property="1037470">
 
               Ver imóvel
 
             </a>
 
             <a class="btn secondary"
-               href="https://wa.me/351926691685?text=Ol%C3%A1%20Hugo.%20Pretendo%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20apartamento%20com%20terra%C3%A7o%20em%20Vila%20do%20Conde."
-               target="_blank"
-               rel="noopener noreferrer"
+               href="imoveis/apartamento-terraco-vila-do-conde-1037470.html#videos"
+               data-track="property_video_section"
+               data-property="1037470">
+
+              Ver vídeos
+
+            </a>
+
+            <a class="btn secondary"
+               href="https://wa.me/351926691685?text=Ol%C3%A1%20Hugo.%20Pretendo%20informa%C3%A7%C3%B5es%20sobre%20o%20im%C3%B3vel%201037470."
+               target="_blank" rel="noopener noreferrer"
                data-track="property_contact"
-               data-property="apartamento-1037470">
+               data-property="1037470">
 
               Pedir informações
 
@@ -669,66 +855,84 @@
 
         </article>
 
-        <!-- IMÓVEL 2 -->
+        <!-- MORADIA CAXINAS -->
 
         <article class="card property-card"
                  data-type="moradia"
+                 data-typology="T5"
                  data-price="500000"
+                 data-mode="venda"
+                 data-video="true"
+                 data-media="video"
                  data-order="2">
 
           <div class="property-card-image">
 
-            <a href="imoveis/moradia-t5-caxinas.html">
+            <a href="imoveis/moradia-t5-caxinas.html"
+               data-track="property_view"
+               data-property="moradia-t5-caxinas">
 
-              <img
-                src="assets/images/imoveis/moradia-t5-caxinas/4.png"
-                alt="Moradia T5 com T1 independente nas Caxinas, Vila do Conde"
-                loading="lazy"
-                decoding="async">
+              <img src="assets/images/imoveis/moradia-t5-caxinas/4.png"
+                   alt="Moradia T5 com T1 independente nas Caxinas"
+                   loading="lazy"
+                   decoding="async">
+
+            </a>
+
+            <a class="property-media"
+               href="imoveis/moradia-t5-caxinas.html#video-apresentacao"
+               data-track="property_video_section"
+               data-property="moradia-t5-caxinas">
+
+              &#9654; Apresentação em vídeo
 
             </a>
 
           </div>
 
-          <span class="property-location">
+          <span class="property-location">Caxinas | Vila do Conde</span>
 
-            Caxinas | Vila do Conde
-
-          </span>
+          <span class="property-status">Venda</span>
 
           <h3>
 
-            <a href="imoveis/moradia-t5-caxinas.html">
+            <a href="imoveis/moradia-t5-caxinas.html"
+               data-track="property_view"
+               data-property="moradia-t5-caxinas">
 
-              Moradia T5 com T1 independente nas Caxinas
+              Moradia T5 com T1 independente
 
             </a>
 
           </h3>
 
+          <p class="property-price">500.000 €</p>
+
           <div class="property-tags">
 
             <span class="property-tag">T5 + T1</span>
-
-            <span class="property-tag">252 m²</span>
-
+            <span class="property-tag">252 m² brutos</span>
+            <span class="property-tag">Terreno 280 m²</span>
             <span class="property-tag">Garagem</span>
 
           </div>
 
-          <p class="muted">
+          <p>
 
-            Moradia com 252 m² de área bruta,
-            garagem fechada e potencial de
-            habitação própria com rendimento,
-            numa das zonas mais procuradas
-            de Vila do Conde.
+            Moradia com espaço exterior,
+            garagem fechada e T1 independente,
+            com diferentes possibilidades
+            de utilização familiar.
 
           </p>
 
-          <p class="property-price">
+          <p>
 
-            500.000 €
+            Consulte as 18 fotografias
+            e o vídeo de apresentação.
+
+            A eventual utilização autónoma do T1
+            está sujeita a confirmação documental.
 
           </p>
 
@@ -744,9 +948,17 @@
             </a>
 
             <a class="btn secondary"
-               href="https://wa.me/351926691685?text=Ol%C3%A1%20Hugo.%20Pretendo%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20moradia%20T5%20nas%20Caxinas."
-               target="_blank"
-               rel="noopener noreferrer"
+               href="imoveis/moradia-t5-caxinas.html#video-apresentacao"
+               data-track="property_video_section"
+               data-property="moradia-t5-caxinas">
+
+              Ver vídeo
+
+            </a>
+
+            <a class="btn secondary"
+               href="https://wa.me/351926691685?text=Ol%C3%A1%20Hugo.%20Pretendo%20informa%C3%A7%C3%B5es%20sobre%20a%20moradia%20T5%20nas%20Caxinas."
+               target="_blank" rel="noopener noreferrer"
                data-track="property_contact"
                data-property="moradia-t5-caxinas">
 
@@ -758,165 +970,84 @@
 
         </article>
 
-        <!-- IMÓVEL 3 -->
+        <!-- T1 AQUEDUTO FRAÇÃO 3 -->
 
         <article class="card property-card"
-                 data-type="investimento"
-                 data-price="750000"
+                 data-type="apartamento"
+                 data-typology="T1"
+                 data-price="300000"
+                 data-mode="cedencia"
+                 data-video="true"
+                 data-media="video"
                  data-order="3">
 
           <div class="property-card-image">
 
-            <a href="imoveis/conjunto-imobiliario-rio-ave.html">
-
-              <img
-                src="assets/images/imoveis/conjunto-imobiliario-rio-ave/foto-geral-casa-2.jpg"
-                alt="Conjunto imobiliário com vista sobre o Rio Ave em Vila do Conde"
-                loading="lazy"
-                decoding="async">
-
-            </a>
-
-          </div>
-
-          <span class="property-location">
-
-            Zona histórica | Vila do Conde
-
-          </span>
-
-          <h3>
-
-            <a href="imoveis/conjunto-imobiliario-rio-ave.html">
-
-              Conjunto imobiliário com vista sobre o Rio Ave
-
-            </a>
-
-          </h3>
-
-          <div class="property-tags">
-
-            <span class="property-tag">446 m²</span>
-
-            <span class="property-tag">Vista rio</span>
-
-            <span class="property-tag">Investimento</span>
-
-          </div>
-
-          <p class="muted">
-
-            Conjunto com moradia principal,
-            T2 independente e armazém,
-            totalizando 446 m² de área bruta,
-            com potencial de reabilitação
-            em zona histórica.
-
-          </p>
-
-          <p class="property-price">
-
-            750.000 €
-
-          </p>
-
-          <div class="actions">
-
-            <a class="btn primary"
-               href="imoveis/conjunto-imobiliario-rio-ave.html"
+            <a href="imoveis/t1-aqueduto-fracao-3.html"
                data-track="property_view"
-               data-property="conjunto-rio-ave">
+               data-property="126981026-3">
 
-              Ver imóvel
-
-            </a>
-
-            <a class="btn secondary"
-               href="https://wa.me/351926691685?text=Ol%C3%A1%20Hugo.%20Pretendo%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20conjunto%20imobili%C3%A1rio%20com%20vista%20Rio%20Ave."
-               target="_blank"
-               rel="noopener noreferrer"
-               data-track="property_contact"
-               data-property="conjunto-rio-ave">
-
-              Pedir informações
+              <img src="assets/images/imoveis/t1-aqueduto-fracao-3/1.jpg"
+                   alt="T1 Aqueduto Vila do Conde - Fração 3"
+                   loading="lazy"
+                   decoding="async">
 
             </a>
 
-          </div>
+            <a class="property-media"
+               href="imoveis/t1-aqueduto-fracao-3.html#video-apresentacao"
+               data-track="property_video_section"
+               data-property="126981026-3">
 
-        </article>
-
-        <!-- IMÓVEL 4 -->
-
-        <article class="card property-card"
-                 data-type="apartamento"
-                 data-price="300000"
-                 data-order="4">
-
-          <div class="property-card-image">
-
-            <a href="imoveis/t1-aqueduto-fracao-3.html">
-
-              <img
-                src="assets/images/imoveis/t1-aqueduto-fracao-3/1.jpg"
-                alt="Apartamento T1 em condomínio privado junto ao Aqueduto de Vila do Conde, fração 3"
-                loading="lazy"
-                decoding="async">
+              &#9654; Apresentação em vídeo
 
             </a>
 
           </div>
 
-          <span class="property-location">
+          <span class="property-location">Aqueduto | Vila do Conde</span>
 
-            Aqueduto | Vila do Conde
-
-          </span>
+          <span class="property-status">Cedência de posição contratual</span>
 
           <h3>
 
-            <a href="imoveis/t1-aqueduto-fracao-3.html">
+            <a href="imoveis/t1-aqueduto-fracao-3.html"
+               data-track="property_view"
+               data-property="126981026-3">
 
-              T1 em condomínio privado junto ao Aqueduto
+              T1 Aqueduto — Fração 3
 
             </a>
 
           </h3>
 
-          <p class="muted">
-
-            Referência: 126981026-3
-
-          </p>
+          <p class="property-price">300.000 €</p>
 
           <div class="property-tags">
 
             <span class="property-tag">T1</span>
-
-            <span class="property-tag">62 m²</span>
-
+            <span class="property-tag">62 m² úteis</span>
+            <span class="property-tag">98 m² brutos</span>
             <span class="property-tag">Garagem</span>
-
-            <span class="property-tag">Piscina coberta</span>
 
           </div>
 
-          <p class="muted">
+          <p>
 
-            Apartamento T1 de rés do chão,
-            com 62 m², lugar de garagem,
-            elevador, zonas verdes,
-            piscina coberta e localização
-            central em Vila do Conde.
+            Apartamento de rés do chão em condomínio privado,
+            com piscina coberta, sauna, espaços verdes,
+            elevador e lugar de estacionamento previstos.
 
           </p>
 
-          <p class="property-price">
+          <p>
 
-            300.000 €
+            Conclusão prevista para 2027.
+            Consulte as condições específicas da cedência.
 
           </p>
+
+          <p class="property-reference">Ref. 126981026-3</p>
 
           <div class="actions">
 
@@ -930,9 +1061,17 @@
             </a>
 
             <a class="btn secondary"
-               href="https://wa.me/351926691685?text=Ol%C3%A1%20Hugo.%20Pretendo%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20T1%20Aqueduto%20refer%C3%AAncia%20126981026-3."
-               target="_blank"
-               rel="noopener noreferrer"
+               href="imoveis/t1-aqueduto-fracao-3.html#video-apresentacao"
+               data-track="property_video_section"
+               data-property="126981026-3">
+
+              Ver vídeo
+
+            </a>
+
+            <a class="btn secondary"
+               href="https://wa.me/351926691685?text=Ol%C3%A1%20Hugo.%20Pretendo%20informa%C3%A7%C3%B5es%20sobre%20o%20T1%20Aqueduto%20ref.%20126981026-3."
+               target="_blank" rel="noopener noreferrer"
                data-track="property_contact"
                data-property="126981026-3">
 
@@ -944,76 +1083,85 @@
 
         </article>
 
-        <!-- IMÓVEL 5 -->
+        <!-- T1 AQUEDUTO FRAÇÃO 4 -->
 
         <article class="card property-card"
                  data-type="apartamento"
+                 data-typology="T1"
                  data-price="300000"
-                 data-order="5">
+                 data-mode="cedencia"
+                 data-video="true"
+                 data-media="video"
+                 data-order="4">
 
           <div class="property-card-image">
 
-            <a href="imoveis/t1-aqueduto-fracao-4.html">
+            <a href="imoveis/t1-aqueduto-fracao-4.html"
+               data-track="property_view"
+               data-property="126981026-4">
 
-              <img
-                src="assets/images/imoveis/t1-aqueduto-fracao-4/1.jpg"
-                alt="Apartamento T1 contemporâneo junto ao Aqueduto de Vila do Conde, fração 4"
-                loading="lazy"
-                decoding="async">
+              <img src="assets/images/imoveis/t1-aqueduto-fracao-4/1.jpg"
+                   alt="T1 Aqueduto Vila do Conde - Fração 4"
+                   loading="lazy"
+                   decoding="async">
+
+            </a>
+
+            <a class="property-media"
+               href="imoveis/t1-aqueduto-fracao-4.html#video-apresentacao"
+               data-track="property_video_section"
+               data-property="126981026-4">
+
+              &#9654; Apresentação em vídeo
 
             </a>
 
           </div>
 
-          <span class="property-location">
+          <span class="property-location">Aqueduto | Vila do Conde</span>
 
-            Aqueduto | Vila do Conde
-
-          </span>
+          <span class="property-status">Cedência de posição contratual</span>
 
           <h3>
 
-            <a href="imoveis/t1-aqueduto-fracao-4.html">
+            <a href="imoveis/t1-aqueduto-fracao-4.html"
+               data-track="property_view"
+               data-property="126981026-4">
 
-              T1 contemporâneo em condomínio privado
+              T1 Aqueduto — Fração 4
 
             </a>
 
           </h3>
 
-          <p class="muted">
-
-            Referência: 126981026-4
-
-          </p>
+          <p class="property-price">300.000 €</p>
 
           <div class="property-tags">
 
             <span class="property-tag">T1</span>
-
-            <span class="property-tag">62 m²</span>
-
+            <span class="property-tag">62 m² úteis</span>
+            <span class="property-tag">98 m² brutos</span>
             <span class="property-tag">Garagem</span>
-
-            <span class="property-tag">Elevador</span>
 
           </div>
 
-          <p class="muted">
+          <p>
 
-            Apartamento T1 contemporâneo
-            de rés do chão, com 62 m²,
-            garagem e elevador,
-            com enquadramento para
-            habitação própria ou investimento.
+            Apartamento contemporâneo de rés do chão
+            em condomínio privado, com garagem,
+            arrumos, elevador e zonas comuns previstas.
 
           </p>
 
-          <p class="property-price">
+          <p>
 
-            300.000 €
+            Conclusão prevista para 2027.
+            Consulte a documentação e condições
+            comerciais desta unidade.
 
           </p>
+
+          <p class="property-reference">Ref. 126981026-4</p>
 
           <div class="actions">
 
@@ -1027,9 +1175,17 @@
             </a>
 
             <a class="btn secondary"
-               href="https://wa.me/351926691685?text=Ol%C3%A1%20Hugo.%20Pretendo%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20T1%20Aqueduto%20refer%C3%AAncia%20126981026-4."
-               target="_blank"
-               rel="noopener noreferrer"
+               href="imoveis/t1-aqueduto-fracao-4.html#video-apresentacao"
+               data-track="property_video_section"
+               data-property="126981026-4">
+
+              Ver vídeo
+
+            </a>
+
+            <a class="btn secondary"
+               href="https://wa.me/351926691685?text=Ol%C3%A1%20Hugo.%20Pretendo%20informa%C3%A7%C3%B5es%20sobre%20o%20T1%20Aqueduto%20ref.%20126981026-4."
+               target="_blank" rel="noopener noreferrer"
                data-track="property_contact"
                data-property="126981026-4">
 
@@ -1041,46 +1197,174 @@
 
         </article>
 
+        <!-- CONJUNTO RIO AVE -->
+
+        <article class="card property-card"
+                 data-type="investimento"
+                 data-typology="conjunto"
+                 data-price="750000"
+                 data-mode="venda"
+                 data-video="false"
+                 data-media="simulador"
+                 data-order="5">
+
+          <div class="property-card-image">
+
+            <a href="imoveis/conjunto-imobiliario-rio-ave.html"
+               data-track="property_view"
+               data-property="conjunto-imobiliario-rio-ave">
+
+              <img src="assets/images/imoveis/conjunto-imobiliario-rio-ave/foto-geral-casa-2.jpg"
+                   alt="Conjunto imobiliário com vista sobre o Rio Ave"
+                   loading="lazy"
+                   decoding="async">
+
+            </a>
+
+            <a class="property-media"
+               href="imoveis/conjunto-imobiliario-rio-ave.html#simulador-reabilitacao"
+               data-track="property_calculator_open"
+               data-property="conjunto-imobiliario-rio-ave">
+
+              Simulador de investimento
+
+            </a>
+
+          </div>
+
+          <span class="property-location">
+
+            Zona histórica | Vila do Conde
+
+          </span>
+
+          <span class="property-status">Venda | Investimento</span>
+
+          <h3>
+
+            <a href="imoveis/conjunto-imobiliario-rio-ave.html"
+               data-track="property_view"
+               data-property="conjunto-imobiliario-rio-ave">
+
+              Conjunto imobiliário com vista Rio Ave
+
+            </a>
+
+          </h3>
+
+          <p class="property-price">750.000 €</p>
+
+          <div class="property-tags">
+
+            <span class="property-tag">446 m² brutos</span>
+            <span class="property-tag">Duas casas</span>
+            <span class="property-tag">Armazém</span>
+            <span class="property-tag">Vista rio</span>
+
+          </div>
+
+          <p>
+
+            Conjunto imobiliário na zona histórica,
+            composto por casa principal, segunda casa
+            e armazém.
+
+          </p>
+
+          <p>
+
+            Potencial de reabilitação sujeito
+            a avaliação técnica e urbanística.
+
+            Inclui simulador de investimento
+            e reabilitação.
+
+          </p>
+
+          <div class="actions">
+
+            <a class="btn primary"
+               href="imoveis/conjunto-imobiliario-rio-ave.html"
+               data-track="property_view"
+               data-property="conjunto-imobiliario-rio-ave">
+
+              Ver imóvel
+
+            </a>
+
+            <a class="btn secondary"
+               href="imoveis/conjunto-imobiliario-rio-ave.html#simulador-reabilitacao"
+               data-track="property_calculator_open"
+               data-property="conjunto-imobiliario-rio-ave">
+
+              Simular investimento
+
+            </a>
+
+            <a class="btn secondary"
+               href="https://wa.me/351926691685?text=Ol%C3%A1%20Hugo.%20Pretendo%20informa%C3%A7%C3%B5es%20sobre%20o%20conjunto%20imobili%C3%A1rio%20Rio%20Ave."
+               target="_blank" rel="noopener noreferrer"
+               data-track="property_contact"
+               data-property="conjunto-imobiliario-rio-ave">
+
+              Pedir informações
+
+            </a>
+
+          </div>
+
+        </article>
+
       </div>
 
-      <!-- RESULTADO SEM IMÓVEIS -->
+      <!-- SEM RESULTADOS -->
 
-      <div class="empty-results"
-           id="empty-results"
-           hidden>
+      <div class="empty-results" id="empty-results" hidden>
 
-        <h3>
-
-          Não foram encontrados imóveis
-          com os critérios selecionados.
-
-        </h3>
+        <h3>Nenhum imóvel corresponde aos critérios selecionados.</h3>
 
         <p>
 
-          Experimente alterar os filtros ou
-          entre em contacto comigo para
-          uma procura personalizada.
+          Experimente alterar os filtros ou solicite
+          acompanhamento numa procura personalizada.
 
         </p>
 
-        <a class="btn primary"
-           href="contactos.html"
-           data-track="comprador_contact">
+        <div class="actions">
 
-          Solicitar apoio na procura
+          <button class="btn secondary"
+                  type="button"
+                  id="reset-empty">
 
-        </a>
+            Limpar filtros
+
+          </button>
+
+          <a class="btn primary"
+             href="contactos.html"
+             data-track="comprador_contact">
+
+            Pedir apoio na procura
+
+          </a>
+
+        </div>
 
       </div>
 
       <p class="property-note">
 
-        Os preços e a disponibilidade dos imóveis
+        Os preços, disponibilidade e características
         estão sujeitos a confirmação.
-        A informação apresentada não dispensa
-        a consulta da documentação e a confirmação
-        das características de cada propriedade.
+
+        Os valores das cedências de posição contratual
+        devem ser interpretados de acordo com as condições
+        específicas de cada operação.
+
+        As imagens e vídeos de projetos ou propostas de reformulação
+        poderão ter caráter ilustrativo.
+
+        Consulte a documentação aplicável antes de qualquer compromisso.
 
       </p>
 
@@ -1088,43 +1372,132 @@
 
   </section>
 
-  <!-- APOIO A COMPRADORES -->
+  <!-- VÍDEOS -->
 
-  <section class="section">
+  <section class="section" id="apresentacoes-video">
 
     <div class="container grid-2">
 
       <div>
 
-        <div class="section-heading">
+        <span class="kicker">Conheça os imóveis à distância</span>
 
-          <span class="kicker">
-            Procura personalizada
-          </span>
+        <h2>Apresentações em vídeo</h2>
 
-          <h2>
+        <p>
 
-            Ainda não encontrou a casa que procura?
+          Conheça melhor as propriedades antes de marcar
+          uma visita presencial.
 
-          </h2>
+          Consulte os vídeos comerciais, a apresentação
+          dos espaços e as propostas ilustrativas
+          de reformulação disponíveis.
+
+        </p>
+
+        <div class="actions">
+
+          <a class="btn primary"
+             href="#carteira-imoveis"
+             id="video-filter-bottom"
+             data-track="portfolio_media_view">
+
+            Consultar imóveis com vídeo
+
+          </a>
 
         </div>
 
-        <p class="muted">
+      </div>
 
-          A seleção de imóveis apresentada
-          neste website não representa
-          necessariamente todas as oportunidades
-          que poderão corresponder ao seu perfil.
+      <div class="card method-card">
+
+        <h3>Vídeos disponíveis</h3>
+
+        <ul class="list-clean">
+
+          <li>
+            <a href="imoveis/apartamento-terraco-vila-do-conde-1037470.html#videos"
+               data-track="property_video_section"
+               data-property="1037470">
+
+              Apartamento com terraço — apresentação
+
+            </a>
+          </li>
+
+          <li>
+            <a href="imoveis/apartamento-terraco-vila-do-conde-1037470.html#video-reformulacao"
+               data-track="marketing_example_view"
+               data-property="1037470">
+
+              Apartamento — proposta de reformulação
+
+            </a>
+          </li>
+
+          <li>
+            <a href="imoveis/moradia-t5-caxinas.html#video-apresentacao"
+               data-track="property_video_section"
+               data-property="moradia-t5-caxinas">
+
+              Moradia T5 nas Caxinas
+
+            </a>
+          </li>
+
+          <li>
+            <a href="imoveis/t1-aqueduto-fracao-3.html#video-apresentacao"
+               data-track="property_video_section"
+               data-property="126981026-3">
+
+              Empreendimento Aqueduto — apartamentos T1
+
+            </a>
+          </li>
+
+        </ul>
+
+        <p class="property-note">
+
+          O vídeo do empreendimento Aqueduto
+          é comum às duas unidades T1.
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- APOIO A COMPRADORES -->
+
+  <section class="section section-soft">
+
+    <div class="container grid-2">
+
+      <div>
+
+        <span class="kicker">Procura personalizada</span>
+
+        <h2>Ainda não encontrou a casa que procura?</h2>
+
+        <p>
+
+          A seleção apresentada neste website
+          não representa necessariamente todas
+          as oportunidades que poderão corresponder
+          ao seu perfil.
 
         </p>
 
         <p>
 
-          Partilhe comigo os seus critérios
-          de localização, tipologia, orçamento
-          e características pretendidas para
-          desenvolvermos uma procura personalizada.
+          Partilhe comigo os seus critérios de localização,
+          tipologia, orçamento e características pretendidas.
+
+          Posso ajudá-lo a desenvolver uma procura personalizada.
 
         </p>
 
@@ -1139,9 +1512,11 @@
           </a>
 
           <a class="btn secondary"
-             href="servicos.html">
+             href="https://wa.me/351926691685"
+             target="_blank" rel="noopener noreferrer"
+             data-track="whatsapp_contact">
 
-            Conhecer os serviços
+            Falar por WhatsApp
 
           </a>
 
@@ -1151,29 +1526,89 @@
 
       <div class="card method-card">
 
-        <h3>
-
-          O que pode esperar
-
-        </h3>
+        <h3>O que pode esperar</h3>
 
         <ul class="list-clean">
 
           <li>Identificação das suas necessidades</li>
-
           <li>Seleção de oportunidades adequadas</li>
-
           <li>Conhecimento do mercado local</li>
-
-          <li>Organização e acompanhamento de visitas</li>
-
+          <li>Organização de visitas</li>
           <li>Análise das condições comerciais</li>
-
           <li>Apoio na negociação</li>
-
           <li>Acompanhamento até à escritura</li>
 
         </ul>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- INVESTIDORES -->
+
+  <section class="section">
+
+    <div class="container grid-2">
+
+      <div>
+
+        <span class="kicker">Investimento imobiliário</span>
+
+        <h2>Analise os números antes de investir</h2>
+
+        <p>
+
+          Utilize as ferramentas de simulação
+          para estudar diferentes cenários
+          de aquisição, arrendamento ou reabilitação.
+
+        </p>
+
+        <div class="actions">
+
+          <a class="btn primary"
+             href="investimento.html#simulador"
+             data-track="rental_calculator_open">
+
+            Simular rentabilidade de arrendamento
+
+          </a>
+
+          <a class="btn secondary"
+             href="imoveis/conjunto-imobiliario-rio-ave.html#simulador-reabilitacao"
+             data-track="rehab_calculator_open">
+
+            Simular reabilitação e revenda
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="card method-card">
+
+        <h3>Análise económica</h3>
+
+        <ul class="list-clean">
+
+          <li>Custos de aquisição</li>
+          <li>Rendimentos de arrendamento</li>
+          <li>Custos de exploração</li>
+          <li>Financiamento</li>
+          <li>Reabilitação e modernização</li>
+          <li>Retorno estimado do investimento</li>
+
+        </ul>
+
+        <p class="property-note">
+
+          Simulações indicativas, sem garantia
+          de rentabilidade ou valorização futura.
+
+        </p>
 
       </div>
 
@@ -1189,16 +1624,9 @@
 
       <div class="section-heading">
 
-        <span class="kicker">
-          Comprar casa no Norte de Portugal
-        </span>
+        <span class="kicker">Comprar casa no Norte de Portugal</span>
 
-        <h2>
-
-          Descubra as zonas onde desenvolvo
-          a minha atividade imobiliária
-
-        </h2>
+        <h2>Descubra as zonas onde desenvolvo a minha atividade</h2>
 
       </div>
 
@@ -1210,10 +1638,9 @@
 
           <p>
 
-            Uma localização que combina
-            património histórico, proximidade
-            ao mar, zonas residenciais
-            e acessibilidade à região do Porto.
+            Património histórico, proximidade ao mar,
+            zonas residenciais e acessibilidade
+            à região do Porto.
 
           </p>
 
@@ -1231,10 +1658,8 @@
 
           <p>
 
-            Uma cidade costeira com diferentes
-            perfis residenciais e oportunidades
-            para habitação própria, segunda
-            residência ou investimento.
+            Cidade costeira com diferentes perfis
+            residenciais e oportunidades de aquisição.
 
           </p>
 
@@ -1252,10 +1677,9 @@
 
           <p>
 
-            Uma região com diferentes mercados
-            imobiliários, desde zonas urbanas
-            consolidadas até localizações
-            residenciais e de investimento.
+            Diferentes mercados imobiliários,
+            localizações urbanas e oportunidades
+            de investimento.
 
           </p>
 
@@ -1281,65 +1705,37 @@
 
       <div>
 
-        <div class="section-heading">
+        <span class="kicker">Compradores internacionais</span>
 
-          <span class="kicker">
-            Compradores internacionais
-          </span>
-
-          <h2>
-
-            Está a pensar comprar casa em Portugal?
-
-          </h2>
-
-        </div>
+        <h2>Está a pensar comprar casa em Portugal?</h2>
 
         <p>
 
-          Disponibilizo acompanhamento
-          personalizado para clientes
-          internacionais que procuram
-          imóveis em Vila do Conde,
-          Póvoa de Varzim e Grande Porto.
+          Disponibilizo acompanhamento personalizado
+          para clientes internacionais que procuram
+          imóveis em Vila do Conde, Póvoa de Varzim
+          e Grande Porto.
 
         </p>
 
-        <p>
+        <a class="btn primary"
+           href="comprar-em-portugal.html">
 
-          Conheça as principais etapas
-          do processo de compra e
-          beneficie de apoio local
-          durante a aquisição.
+          Guia para comprar em Portugal
 
-        </p>
-
-        <div class="actions">
-
-          <a class="btn primary"
-             href="comprar-em-portugal.html">
-
-            Guia para comprar em Portugal
-
-          </a>
-
-        </div>
+        </a>
 
       </div>
 
       <div class="card method-card">
 
-        <h3>
-
-          International buyers
-
-        </h3>
+        <h3>International buyers</h3>
 
         <p lang="en">
 
           Looking for a property in Portugal?
-          Discover our property selection
-          and personalised real estate services.
+          Discover my property selection and personalised
+          real estate services.
 
         </p>
 
@@ -1369,7 +1765,7 @@
 
   </section>
 
-  <!-- CAPTAÇÃO DE PROPRIETÁRIOS -->
+  <!-- PROPRIETÁRIOS -->
 
   <section class="section section-soft">
 
@@ -1377,34 +1773,16 @@
 
       <div>
 
-        <div class="section-heading">
+        <span class="kicker">Proprietários vendedores</span>
 
-          <span class="kicker">
-            Proprietários vendedores
-          </span>
-
-          <h2>
-
-            Tem um imóvel para vender?
-
-          </h2>
-
-        </div>
+        <h2>Tem um imóvel para vender?</h2>
 
         <p>
 
           Conheça o posicionamento comercial
           da sua propriedade e descubra
-          como preparar uma estratégia
-          de venda ajustada ao mercado.
-
-        </p>
-
-        <p>
-
-          Solicite uma análise inicial
-          ao seu imóvel em Vila do Conde,
-          Póvoa de Varzim ou Grande Porto.
+          como uma estratégia de promoção personalizada
+          pode contribuir para a sua divulgação.
 
         </p>
 
@@ -1418,28 +1796,29 @@
 
           </a>
 
+          <a class="btn secondary"
+             href="index.html#marketing-imobiliario"
+             data-track="seller_marketing_interest">
+
+            Conhecer a estratégia de promoção
+
+          </a>
+
         </div>
 
       </div>
 
       <div class="card method-card">
 
-        <h3>
-
-          Uma estratégia personalizada
-
-        </h3>
+        <h3>Promoção imobiliária personalizada</h3>
 
         <ul class="list-clean">
 
           <li>Análise de mercado</li>
-
           <li>Posicionamento comercial</li>
-
           <li>Preparação e valorização</li>
-
-          <li>Marketing imobiliário</li>
-
+          <li>Fotografia e conteúdos audiovisuais</li>
+          <li>Divulgação digital</li>
           <li>Negociação e acompanhamento</li>
 
         </ul>
@@ -1450,7 +1829,7 @@
 
   </section>
 
-  <!-- CHAMADA PARA AÇÃO FINAL -->
+  <!-- CTA FINAL -->
 
   <section class="final-cta-band">
 
@@ -1458,19 +1837,13 @@
 
       <div class="final-cta-copy">
 
-        <h2>
-
-          Vamos encontrar o imóvel certo
-          para os seus objetivos.
-
-        </h2>
+        <h2>Encontre o imóvel adequado aos seus objetivos.</h2>
 
         <p>
 
           Fale comigo para esclarecer dúvidas,
-          solicitar informações adicionais,
-          agendar uma visita ou iniciar
-          uma procura personalizada.
+          solicitar informações adicionais
+          ou iniciar uma procura personalizada.
 
         </p>
 
@@ -1488,8 +1861,7 @@
 
         <a class="btn btn-outline-light"
            href="https://wa.me/351926691685"
-           target="_blank"
-           rel="noopener noreferrer"
+           target="_blank" rel="noopener noreferrer"
            data-track="whatsapp_contact">
 
           Falar por WhatsApp
@@ -1524,27 +1896,19 @@
 
         <div class="footer-iad-main">
 
-          <img
-            src="assets/images/brand/iad-real-estate-blue.png"
-            alt="iad Real Estate"
-            loading="lazy">
+          <img src="assets/images/brand/iad-real-estate-blue.png"
+               alt="iad Real Estate" loading="lazy">
 
         </div>
 
-        <div class="footer-iad-web">
-
-          iad Portugal
-
-        </div>
+        <div class="footer-iad-web">iad Portugal</div>
 
       </div>
 
       <h3>Hugo Silva</h3>
 
       <p>Consultor Imobiliário Independente</p>
-
       <p class="footer-brand-name">iad Portugal</p>
-
       <p>Licença AMI 11220</p>
 
     </div>
@@ -1582,8 +1946,7 @@
       <p>
 
         <a href="https://wa.me/351926691685"
-           target="_blank"
-           rel="noopener noreferrer"
+           target="_blank" rel="noopener noreferrer"
            data-track="whatsapp_contact">
 
           Enviar mensagem
@@ -1601,20 +1964,8 @@
       <p>
 
         Vila do Conde<br>
-
         Póvoa de Varzim<br>
-
         Grande Porto
-
-      </p>
-
-      <h4>Sede iad Portugal</h4>
-
-      <p>
-
-        Avenida da Boavista, 934<br>
-
-        4100-112 Porto
 
       </p>
 
@@ -1627,28 +1978,21 @@
       <p>
 
         <a href="https://www.instagram.com/hugocgsilva_realestate_advisor/"
-           target="_blank"
-           rel="noopener noreferrer">
+           target="_blank" rel="noopener noreferrer">
 
           Instagram
 
-        </a>
-
-        ·
+        </a> ·
 
         <a href="https://www.facebook.com/profile.php?id=61569159142853"
-           target="_blank"
-           rel="noopener noreferrer">
+           target="_blank" rel="noopener noreferrer">
 
           Facebook
 
-        </a>
-
-        ·
+        </a> ·
 
         <a href="https://www.linkedin.com/in/hugo-silva-72b35031/"
-           target="_blank"
-           rel="noopener noreferrer">
+           target="_blank" rel="noopener noreferrer">
 
           LinkedIn
 
@@ -1656,25 +2000,17 @@
 
       </p>
 
-      <h4>Informação legal</h4>
+      <h4>Privacidade</h4>
 
       <p>
 
-        <a href="privacidade.html">
+        <button type="button"
+                class="privacy-button"
+                id="cookie-settings">
 
-          Política de privacidade
+          Preferências de cookies
 
-        </a>
-
-      </p>
-
-      <p>
-
-        <a href="termos.html">
-
-          Termos e condições
-
-        </a>
+        </button>
 
       </p>
 
@@ -1690,26 +2026,78 @@
 
 </footer>
 
-<!-- FILTROS DE IMÓVEIS -->
+<!-- PREFERÊNCIAS DE PRIVACIDADE -->
+
+<div class="cookie-notice"
+     id="cookie-notice"
+     role="region"
+     aria-label="Preferências de privacidade"
+     hidden>
+
+  <strong>Preferências de privacidade</strong>
+
+  <p>
+
+    Esta página pode utilizar o Google Analytics
+    para medir visitas e interações.
+
+    Esta ferramenta apenas é ativada mediante autorização.
+
+    A utilização dos filtros de pesquisa não depende
+    da aceitação do Analytics.
+
+  </p>
+
+  <div class="actions">
+
+    <button type="button"
+            class="btn secondary"
+            id="accept-analytics">
+
+      Aceitar análise de utilização
+
+    </button>
+
+    <button type="button"
+            class="btn secondary"
+            id="reject-analytics">
+
+      Recusar
+
+    </button>
+
+  </div>
+
+</div>
+
+<!-- FILTROS DE PESQUISA -->
 
 <script>
 
   const propertyGrid =
     document.getElementById("property-grid");
 
-  const propertyCards =
-    Array.from(
-      propertyGrid.querySelectorAll(".property-card")
-    );
+  const propertyCards = Array.from(
+    propertyGrid.querySelectorAll(".property-card")
+  );
 
-  const typeFilter =
-    document.getElementById("filter-type");
+  const filters = {
 
-  const priceFilter =
-    document.getElementById("filter-price");
+    type: document.getElementById("filter-type"),
 
-  const sortFilter =
-    document.getElementById("filter-sort");
+    typology: document.getElementById("filter-typology"),
+
+    price: document.getElementById("filter-price"),
+
+    mode: document.getElementById("filter-mode"),
+
+    sort: document.getElementById("filter-sort"),
+
+    media: document.getElementById("filter-media"),
+
+    video: document.getElementById("filter-video")
+
+  };
 
   const resultsCounter =
     document.getElementById("results-counter");
@@ -1717,63 +2105,81 @@
   const emptyResults =
     document.getElementById("empty-results");
 
-  const resetFilters =
-    document.getElementById("reset-filters");
+  document.getElementById("property-filters").hidden = false;
 
+  function updateProperties(sendAnalytics = false){
 
-  function updateProperties(trackEvent = false) {
-
-    const selectedType = typeFilter.value;
-
-    const selectedPrice = priceFilter.value;
-
-    const selectedSort = sortFilter.value;
-
-    let visibleCount = 0;
+    const type = filters.type.value;
+    const typology = filters.typology.value;
+    const price = filters.price.value;
+    const mode = filters.mode.value;
+    const sort = filters.sort.value;
+    const media = filters.media.value;
+    const onlyVideo = filters.video.checked;
 
     const sortedCards = [...propertyCards];
 
-    sortedCards.sort(function(a, b) {
+    sortedCards.sort(function(a,b){
 
-      const priceA = Number(a.dataset.price);
+      if(sort==="price-asc"){
 
-      const priceB = Number(b.dataset.price);
-
-      if (selectedSort === "price-asc") {
-
-        return priceA - priceB;
+        return Number(a.dataset.price) -
+               Number(b.dataset.price);
 
       }
 
-      if (selectedSort === "price-desc") {
+      if(sort==="price-desc"){
 
-        return priceB - priceA;
+        return Number(b.dataset.price) -
+               Number(a.dataset.price);
 
       }
 
-      return (
-        Number(a.dataset.order) -
-        Number(b.dataset.order)
-      );
+      return Number(a.dataset.order) -
+             Number(b.dataset.order);
 
     });
 
+    let visibleCount = 0;
 
-    sortedCards.forEach(function(card) {
+    sortedCards.forEach(function(card){
 
       const matchesType =
-        selectedType === "all" ||
-        card.dataset.type === selectedType;
+        type==="all" ||
+        card.dataset.type===type;
+
+      const matchesTypology =
+        typology==="all" ||
+        card.dataset.typology===typology;
 
       const matchesPrice =
-        selectedPrice === "all" ||
-        Number(card.dataset.price) <= Number(selectedPrice);
+        price==="all" ||
+        Number(card.dataset.price)<=Number(price);
 
-      const isVisible = matchesType && matchesPrice;
+      const matchesMode =
+        mode==="all" ||
+        card.dataset.mode===mode;
+
+      const matchesVideo =
+        !onlyVideo ||
+        card.dataset.video==="true";
+
+      const matchesMedia =
+        media==="all" ||
+        card.dataset.media.split(" ").includes(media);
+
+      const isVisible =
+
+        matchesType &&
+        matchesTypology &&
+        matchesPrice &&
+        matchesMode &&
+        matchesVideo &&
+        matchesMedia;
 
       card.hidden = !isVisible;
 
-      if (isVisible) {
+      if(isVisible){
 
         visibleCount++;
 
@@ -1783,27 +2189,28 @@
 
     });
 
-
     resultsCounter.textContent =
-      visibleCount === 1
+
+      visibleCount===1
+
         ? "1 imóvel encontrado"
-        : visibleCount + " imóveis encontrados";
 
+        : visibleCount+" imóveis encontrados";
 
-    emptyResults.hidden = visibleCount !== 0;
+    emptyResults.hidden = visibleCount!==0;
 
+    if(sendAnalytics){
 
-    if (trackEvent && typeof gtag === "function") {
+      trackEvent("property_filter",{
 
-      gtag("event", "property_filter", {
-
-        property_type: selectedType,
-
-        maximum_price: selectedPrice,
-
-        sort_order: selectedSort,
-
-        results_count: visibleCount
+        property_type:type,
+        property_typology:typology,
+        maximum_price:price,
+        transaction_mode:mode,
+        sort_order:sort,
+        content_type:media,
+        video_only:onlyVideo ? "yes" : "no",
+        results_count:visibleCount
 
       });
 
@@ -1811,85 +2218,174 @@
 
   }
 
+  Object.values(filters).forEach(function(filter){
 
-  typeFilter.addEventListener("change", function() {
+    filter.addEventListener("change",function(){
 
-    updateProperties(true);
+      updateProperties(true);
 
-  });
-
-
-  priceFilter.addEventListener("change", function() {
-
-    updateProperties(true);
+    });
 
   });
 
+  function resetAllFilters(){
 
-  sortFilter.addEventListener("change", function() {
-
-    updateProperties(true);
-
-  });
-
-
-  resetFilters.addEventListener("click", function() {
-
-    typeFilter.value = "all";
-
-    priceFilter.value = "all";
-
-    sortFilter.value = "default";
+    filters.type.value = "all";
+    filters.typology.value = "all";
+    filters.price.value = "all";
+    filters.mode.value = "all";
+    filters.sort.value = "default";
+    filters.media.value = "all";
+    filters.video.checked = false;
 
     updateProperties();
 
-  });
+  }
 
+  document.getElementById("reset-filters")
+    .addEventListener("click",resetAllFilters);
+
+  document.getElementById("reset-empty")
+    .addEventListener("click",resetAllFilters);
+
+  function showVideoProperties(){
+
+    resetAllFilters();
+
+    filters.video.checked = true;
+
+    updateProperties(true);
+
+  }
+
+  document.getElementById("show-video-properties")
+    .addEventListener("click",showVideoProperties);
+
+  document.getElementById("video-filter-bottom")
+    .addEventListener("click",showVideoProperties);
 
   updateProperties();
 
 </script>
 
-<!-- GOOGLE ANALYTICS - EVENTOS -->
+<!-- CONSENTIMENTO ANALYTICS -->
 
 <script>
 
-  document.addEventListener("click", function(event) {
+  const cookieNotice =
+    document.getElementById("cookie-notice");
 
-    const link = event.target.closest("a");
+  function savePreference(value){
 
-    if (!link) {
+    try{
 
-      return;
+      localStorage.setItem(
+        "hs_analytics_consent",
+        value
+      );
 
-    }
+    }catch(error){}
 
-    const eventName = link.dataset.track;
+  }
 
-    if (!eventName || typeof gtag !== "function") {
+  try{
 
-      return;
+    const preference =
+      localStorage.getItem("hs_analytics_consent");
 
-    }
+    cookieNotice.hidden =
 
-    gtag("event", eventName, {
+      preference==="accepted" ||
+      preference==="rejected";
 
-      event_category: "website_interaction",
+  }catch(error){
 
-      event_label: link.textContent.trim(),
+    cookieNotice.hidden = false;
 
-      property_reference: link.dataset.property || "",
+  }
 
-      page_location: window.location.href,
+  document.getElementById("accept-analytics")
+    .addEventListener("click",function(){
 
-      link_url: link.href
+      savePreference("accepted");
+
+      enableAnalytics();
+
+      cookieNotice.hidden = true;
 
     });
+
+  document.getElementById("reject-analytics")
+    .addEventListener("click",function(){
+
+      savePreference("rejected");
+
+      analyticsStarted = false;
+
+      window["ga-disable-"+measurementId] = true;
+
+      ["_ga","_ga_0TQ9LZE13V"].forEach(function(name){
+
+        document.cookie =
+          name+"=; Max-Age=0; path=/";
+
+        document.cookie =
+          name+"=; Max-Age=0; path=/; domain="+
+          location.hostname;
+
+      });
+
+      cookieNotice.hidden = true;
+
+    });
+
+  document.getElementById("cookie-settings")
+    .addEventListener("click",function(){
+
+      cookieNotice.hidden = false;
+
+    });
+
+</script>
+
+<!-- EVENTOS COMERCIAIS -->
+
+<script>
+
+  document.addEventListener("click",function(event){
+
+    const link =
+      event.target.closest("a[data-track]");
+
+    if(!link)return;
+
+    const parameters = {
+
+      event_category:"website_interaction",
+
+      event_label:
+        link.textContent.trim() ||
+        link.querySelector("img")?.alt ||
+        "property_image",
+
+      page_location:
+        window.location.origin+
+        window.location.pathname
+
+    };
+
+    if(link.dataset.property){
+
+      parameters.property_reference =
+        link.dataset.property;
+
+    }
+
+    trackEvent(link.dataset.track,parameters);
 
   });
 
 </script>
 
 </body>
-
 </html>
