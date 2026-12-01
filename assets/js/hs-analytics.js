@@ -29,7 +29,7 @@ function enable(){
  if(loaded)return;
  loaded=true;
  send("js",new Date());
- send("config",id,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:safeLocation,page_referrer:""});
+ send("config",id,{send_page_view:false,ignore_referrer:true,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:safeLocation,page_referrer:""});
  const script=document.createElement("script");script.async=true;script.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.appendChild(script);
  track("page_view");if(property)track("property_view");
 }
