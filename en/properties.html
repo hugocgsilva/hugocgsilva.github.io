@@ -41,6 +41,8 @@
 <meta property="og:description" content="Current properties marketed by Hugo Silva in Vila do Conde and surrounding areas.">
 <meta property="og:url" content="https://hugocgsilva.github.io/en/properties.html">
 <meta name="twitter:card" content="summary">
+<script src="/assets/js/hs-analytics.js"></script>
+<script src="/assets/js/properties-data.js"></script><style>.property-card[hidden]{display:none!important}#hs-filters select{display:block;max-width:100%}</style>
 </head>
 <body>
 
@@ -71,7 +73,7 @@
   </div>
 </header>
 
-<main>
+<main><section class="section" id="hs-filters"><div class="container"><h2>Filter properties</h2><div style="display:flex;flex-wrap:wrap;gap:12px;align-items:end"><label>All types<select id="hs-type"><option value="">All types</option><option value="apartment">Apartment</option><option value="house">House</option><option value="complex">Property complex</option></select></label><label>All bedrooms<select id="hs-typology"><option value="">All bedrooms</option><option value="T1">T1</option><option value="T2">T2</option><option value="T5">T5</option><option value="complex">Property complex</option></select></label><label>All transactions<select id="hs-mode"><option value="">All transactions</option><option value="sale">Sale</option><option value="assignment">Contract assignment</option></select></label><label>Maximum price (€)<select id="hs-price"><option value="">All prices</option><option value="245000">245,000</option><option value="300000">300,000</option><option value="500000">500,000</option><option value="750000">750,000</option></select></label><label>Sort by<select id="hs-sort"><option value="">Default</option><option value="asc">Price ascending</option><option value="desc">Price descending</option></select></label><label><input id="hs-video" type="checkbox">Only with video</label><button class="btn secondary" type="button" id="hs-reset">Reset filters</button></div><p id="hs-count" aria-live="polite"></p><a href="videos.html">Property videos</a></div></section>
   <section class="hero">
     <div class="container">
       <div class="hero-copy">
@@ -98,9 +100,9 @@
       </div>
 
       <div class="grid-3">
-        <article class="card property-card"><div class="property-card-image"><img src="https://images.iadportugal.pt/property/broadcast/2026/10/01/01a0f6fd97362994d13fb36ad776cd50.jpg?format=jpeg&amp;width=1200" alt="Apartment with terrace in Vila do Conde"></div><h3>Apartment with terrace in Vila do Conde</h3><p class="muted">Registered as T2 (two bedrooms), currently configured with three bedrooms. 12 m² terrace, third floor, no lift or garage.</p><p><strong>€245,000</strong></p><div class="actions"><a class="btn secondary" href="apartamento-terraco-vila-do-conde-1037470.html">View property</a></div></article>
+        <article class="card property-card" data-property-slug="apartamento-terraco-vila-do-conde-1037470" data-price="245000" data-type="apartment" data-typology="T2" data-mode="sale" data-video="true"><div class="property-card-image"><img src="https://images.iadportugal.pt/property/broadcast/2026/10/01/01a0f6fd97362994d13fb36ad776cd50.jpg?format=jpeg&amp;width=1200" alt="Apartment with terrace in Vila do Conde"></div><h3>Apartment with terrace in Vila do Conde</h3><p class="muted">Registered as T2 (two bedrooms), currently configured with three bedrooms. 12 m² terrace, third floor, no lift or garage.</p><p><strong>€245,000</strong></p><div class="actions"><a class="btn secondary" href="apartamento-terraco-vila-do-conde-1037470.html">View property</a></div></article>
 
-        <article class="card property-card">
+        <article class="card property-card" data-property-slug="moradia-t5-caxinas" data-price="500000" data-type="house" data-typology="T5" data-mode="sale" data-video="true">
           <div class="property-card-image">
             <img src="../assets/images/imoveis/moradia-t5-caxinas/4.png" alt="Five-bedroom house with independent one-bedroom unit in Caxinas">
           </div>
@@ -115,7 +117,7 @@
           </div>
         </article>
 
-        <article class="card property-card">
+        <article class="card property-card" data-property-slug="conjunto-imobiliario-rio-ave" data-price="750000" data-type="complex" data-typology="complex" data-mode="sale" data-video="false">
           <div class="property-card-image">
             <img src="../assets/images/imoveis/conjunto-imobiliario-rio-ave/foto-geral-casa-2.jpg" alt="Property complex with river views in Vila do Conde">
           </div>
@@ -130,7 +132,7 @@
           </div>
         </article>
 
-        <article class="card property-card">
+        <article class="card property-card" data-property-slug="t1-aqueduto-fracao-3" data-price="300000" data-type="apartment" data-typology="T1" data-mode="assignment" data-video="true">
           <div class="property-card-image">
             <img src="../assets/images/imoveis/t1-aqueduto-fracao-3/1.jpg" alt="One-bedroom apartment in private condominium next to the Aqueduct">
           </div>
@@ -143,9 +145,9 @@
           <div class="actions">
             <a class="btn secondary" href="t1-aqueduto-fracao-3.html">View property</a>
           </div>
-        </article>
+        <p>Contract assignment — advertised price; contractual terms to be confirmed.</p></article>
 
-        <article class="card property-card">
+        <article class="card property-card" data-property-slug="t1-aqueduto-fracao-4" data-price="300000" data-type="apartment" data-typology="T1" data-mode="assignment" data-video="true">
           <div class="property-card-image">
             <img src="../assets/images/imoveis/t1-aqueduto-fracao-4/1.jpg" alt="Contemporary one-bedroom apartment next to the Aqueduct">
           </div>
@@ -158,7 +160,7 @@
           <div class="actions">
             <a class="btn secondary" href="t1-aqueduto-fracao-4.html">View property</a>
           </div>
-        </article>
+        <p>Contract assignment — advertised price; contractual terms to be confirmed.</p></article>
       </div>
     </div>
   </section>
@@ -245,6 +247,6 @@
   </div>
 </footer>
 
-</body>
+<script>(()=>{const cards=[...document.querySelectorAll("[data-property-slug]")],byId=id=>document.getElementById("hs-"+id),keys=["type","typology","mode","price","sort","video"];const parent=cards[0]?.parentElement;function update(){const values=Object.fromEntries(keys.map(k=>[k,k==="video"?byId(k).checked:byId(k).value]));let count=0;const sorted=[...cards];if(values.sort)sorted.sort((a,b)=>(Number(a.dataset.price)-Number(b.dataset.price))*(values.sort==="asc"?1:-1));for(const card of sorted){const d=window.HS_PROPERTIES.find(x=>x.slug===card.dataset.propertySlug);const visible=(!values.type||d.type===values.type)&&(!values.typology||d.typology===values.typology)&&(!values.mode||d.mode===values.mode)&&(!values.price||d.price<=Number(values.price))&&(!values.video||d.videos.length>0);card.hidden=!visible;if(visible)count++;parent?.appendChild(card);}byId("count").textContent=count+" "+"Properties found";}for(const k of keys)byId(k).addEventListener("change",()=>{update();window.trackEvent("property_filter");});byId("reset").addEventListener("click",()=>{for(const k of keys){if(k==="video")byId(k).checked=false;else byId(k).value="";}update();window.trackEvent("property_filter");});update();})();</script></body>
 </html>
    
