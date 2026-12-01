@@ -521,6 +521,9 @@
   
 
 <script src="/assets/js/hs-analytics.js"></script>
+<script>const propertyReference="conjunto-imobiliario-rio-ave";
+const propertyTitle="Conjunto imobiliário com vista Rio Ave";
+const propertyUrl="https://hugocgsilva.github.io/imoveis/conjunto-imobiliario-rio-ave.html";</script>
 </head>
 
 <body>
@@ -2999,22 +3002,7 @@
 
 <!-- EVENTOS COMERCIAIS -->
 
-<script>
 
-  document.addEventListener("click",function(event){
-
-    const link=event.target.closest("a[data-track]");
-
-    if(!link)return;
-
-    trackEvent(link.dataset.track,{
-      event_category:"property_listing",
-      event_label:link.textContent.trim()
-    });
-
-  });
-
-</script>
 
 </body>
 </html>
