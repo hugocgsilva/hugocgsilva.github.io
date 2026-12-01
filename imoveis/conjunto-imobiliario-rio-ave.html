@@ -518,78 +518,12 @@
 
   <!-- GOOGLE ANALYTICS MEDIANTE CONSENTIMENTO -->
 
-  <script>
+  
 
-    window.dataLayer=window.dataLayer||[];
-
-    function gtag(){
-      window.dataLayer.push(arguments);
-    }
-
-    const measurementId="G-0TQ9LZE13V";
-
-    const propertyReference="conjunto-imobiliario-rio-ave";
-
-    const propertyTitle="Conjunto imobiliário com vista Rio Ave";
-
-    const propertyUrl="https://hugocgsilva.github.io/imoveis/conjunto-imobiliario-rio-ave.html";
-
-    let analyticsStarted=false;
-    let analyticsLoaded=false;
-
-    window["ga-disable-"+measurementId]=true;
-
-    function enableAnalytics(){
-
-      window["ga-disable-"+measurementId]=false;
-
-      analyticsStarted=true;
-
-      if(analyticsLoaded)return;
-
-      analyticsLoaded=true;
-
-      gtag("js",new Date());
-
-      gtag("config",measurementId,{
-        allow_google_signals:false,
-        allow_ad_personalization_signals:false
-      });
-
-      const script=document.createElement("script");
-
-      script.async=true;
-
-      script.src=
-        "https://www.googletagmanager.com/gtag/js?id="+
-        measurementId;
-
-      document.head.appendChild(script);
-
-    }
-
-    function trackEvent(name,parameters={}){
-
-      if(!analyticsStarted)return;
-
-      gtag("event",name,{
-        property_reference:propertyReference,
-        property_name:propertyTitle,
-        ...parameters
-      });
-
-    }
-
-    try{
-
-      if(localStorage.getItem("hs_analytics_consent")==="accepted"){
-        enableAnalytics();
-      }
-
-    }catch(error){}
-
-  </script>
-
+<script src="/assets/js/hs-analytics.js"></script>
+<script>const propertyReference="conjunto-imobiliario-rio-ave";
+const propertyTitle="Conjunto imobiliário com vista Rio Ave";
+const propertyUrl="https://hugocgsilva.github.io/imoveis/conjunto-imobiliario-rio-ave.html";</script>
 </head>
 
 <body>
@@ -3064,92 +2998,11 @@
 
 <!-- CONSENTIMENTO -->
 
-<script>
 
-  const cookieNotice=document.getElementById("cookie-notice");
-
-  function savePreference(value){
-
-    try{
-
-      localStorage.setItem("hs_analytics_consent",value);
-
-    }catch(error){}
-
-  }
-
-  try{
-
-    const preference=
-      localStorage.getItem("hs_analytics_consent");
-
-    cookieNotice.hidden=
-
-      preference==="accepted"||
-
-      preference==="rejected";
-
-  }catch(error){
-
-    cookieNotice.hidden=false;
-
-  }
-
-  document.getElementById("accept-analytics").onclick=
-    function(){
-
-      savePreference("accepted");
-
-      enableAnalytics();
-
-      cookieNotice.hidden=true;
-
-    };
-
-  document.getElementById("reject-analytics").onclick=
-    function(){
-
-      savePreference("rejected");
-
-      analyticsStarted=false;
-
-      window["ga-disable-"+measurementId]=true;
-
-      document.cookie="_ga=; Max-Age=0; path=/";
-
-      document.cookie="_ga_0TQ9LZE13V=; Max-Age=0; path=/";
-
-      cookieNotice.hidden=true;
-
-    };
-
-  document.getElementById("cookie-settings").onclick=
-    function(){
-
-      cookieNotice.hidden=false;
-
-    };
-
-</script>
 
 <!-- EVENTOS COMERCIAIS -->
 
-<script>
 
-  document.addEventListener("click",function(event){
-
-    const link=event.target.closest("a[data-track]");
-
-    if(!link)return;
-
-    trackEvent(link.dataset.track,{
-      event_category:"property_listing",
-      event_label:link.textContent.trim()
-    });
-
-  });
-
-</script>
 
 </body>
 </html>

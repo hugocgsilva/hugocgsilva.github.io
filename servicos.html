@@ -70,21 +70,9 @@
 
   <!-- GOOGLE ANALYTICS -->
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0TQ9LZE13V"></script>
+  
 
-  <script>
-
-    window.dataLayer = window.dataLayer || [];
-
-    function gtag() {
-      dataLayer.push(arguments);
-    }
-
-    gtag("js", new Date());
-
-    gtag("config", "G-0TQ9LZE13V");
-
-  </script>
+  
 
   <!-- DADOS ESTRUTURADOS -->
 
@@ -233,6 +221,7 @@
 
   </style>
 
+<script src="/assets/js/hs-analytics.js"></script>
 </head>
 
 <body>
@@ -1749,37 +1738,7 @@
 
 <!-- GOOGLE ANALYTICS - EVENTOS -->
 
-<script>
 
-  document.addEventListener("click", function(event) {
-
-    const link = event.target.closest("a");
-
-    if (!link) {
-      return;
-    }
-
-    const eventName = link.dataset.track;
-
-    if (!eventName || typeof gtag !== "function") {
-      return;
-    }
-
-    gtag("event", eventName, {
-
-      event_category: "website_interaction",
-
-      event_label: link.textContent.trim(),
-
-      page_location: window.location.href,
-
-      link_url: link.href
-
-    });
-
-  });
-
-</script>
 
 </body>
 

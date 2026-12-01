@@ -145,62 +145,7 @@
 
   <!-- GOOGLE ANALYTICS MEDIANTE CONSENTIMENTO -->
 
-  <script>
-
-    window.dataLayer = window.dataLayer || [];
-
-    function gtag() {
-      dataLayer.push(arguments);
-    }
-
-    let analyticsStarted = false;
-    let analyticsLoaded = false;
-
-    function enableAnalytics() {
-
-      window["ga-disable-G-0TQ9LZE13V"] = false;
-
-      analyticsStarted = true;
-
-      if (analyticsLoaded) return;
-
-      analyticsLoaded = true;
-
-      gtag("js", new Date());
-
-      gtag("config", "G-0TQ9LZE13V", {
-        allow_google_signals: false,
-        allow_ad_personalization_signals: false
-      });
-
-      const script = document.createElement("script");
-
-      script.async = true;
-
-      script.src =
-        "https://www.googletagmanager.com/gtag/js?id=G-0TQ9LZE13V";
-
-      document.head.appendChild(script);
-
-    }
-
-    try {
-
-      if (
-        localStorage.getItem("hs_analytics_consent") === "accepted"
-      ) {
-
-        enableAnalytics();
-
-      }
-
-    } catch (error) {
-
-      // O website continua funcional.
-
-    }
-
-  </script>
+  
 
   <!-- ESTILOS ESPECÍFICOS -->
 
@@ -315,6 +260,7 @@
 
   </style>
 
+<script src="/assets/js/hs-analytics.js"></script>
 </head>
 
 <body>
@@ -2137,109 +2083,11 @@
 
 <!-- GESTÃO DO CONSENTIMENTO -->
 
-<script>
 
-  const cookieNotice =
-    document.getElementById("cookie-notice");
-
-  function saveAnalyticsPreference(value) {
-
-    try {
-
-      localStorage.setItem(
-        "hs_analytics_consent",
-        value
-      );
-
-    } catch (error) {
-
-      // A preferência aplica-se à visita atual.
-
-    }
-
-  }
-
-  try {
-
-    const preference =
-      localStorage.getItem("hs_analytics_consent");
-
-    cookieNotice.hidden =
-      preference === "accepted" ||
-      preference === "rejected";
-
-  } catch (error) {
-
-    cookieNotice.hidden = false;
-
-  }
-
-  document.getElementById("accept-analytics")
-    .addEventListener("click", function() {
-
-      saveAnalyticsPreference("accepted");
-
-      enableAnalytics();
-
-      cookieNotice.hidden = true;
-
-    });
-
-  document.getElementById("reject-analytics")
-    .addEventListener("click", function() {
-
-      saveAnalyticsPreference("rejected");
-
-      window["ga-disable-G-0TQ9LZE13V"] = true;
-
-      analyticsStarted = false;
-
-      document.cookie =
-        "_ga=; Max-Age=0; path=/";
-
-      document.cookie =
-        "_ga_0TQ9LZE13V=; Max-Age=0; path=/";
-
-      cookieNotice.hidden = true;
-
-    });
-
-  document.getElementById("cookie-settings")
-    .addEventListener("click", function() {
-
-      cookieNotice.hidden = false;
-
-    });
-
-</script>
 
 <!-- GOOGLE ANALYTICS - EVENTOS -->
 
-<script>
 
-  document.addEventListener("click", function(event) {
-
-    const link = event.target.closest("a");
-
-    if (!link || !analyticsStarted) return;
-
-    const eventName = link.dataset.track;
-
-    if (!eventName || typeof gtag !== "function") return;
-
-    gtag("event", eventName, {
-
-      event_category: "professional_profile",
-
-      event_label: link.textContent.trim(),
-
-      page_location: window.location.href
-
-    });
-
-  });
-
-</script>
 
 </body>
 
