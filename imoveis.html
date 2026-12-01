@@ -136,58 +136,7 @@
 
   <!-- GOOGLE ANALYTICS MEDIANTE CONSENTIMENTO -->
 
-  <script>
-    window.dataLayer = window.dataLayer || [];
-
-    function gtag(){
-      window.dataLayer.push(arguments);
-    }
-
-    const measurementId = "G-0TQ9LZE13V";
-
-    let analyticsStarted = false;
-    let analyticsLoaded = false;
-
-    window["ga-disable-" + measurementId] = true;
-
-    function enableAnalytics(){
-
-      window["ga-disable-" + measurementId] = false;
-      analyticsStarted = true;
-
-      if(analyticsLoaded)return;
-
-      analyticsLoaded = true;
-
-      gtag("js",new Date());
-
-      gtag("config",measurementId,{
-        allow_google_signals:false,
-        allow_ad_personalization_signals:false
-      });
-
-      const script = document.createElement("script");
-
-      script.async = true;
-
-      script.src =
-        "https://www.googletagmanager.com/gtag/js?id=" +
-        measurementId;
-
-      document.head.appendChild(script);
-    }
-
-    function trackEvent(name,parameters={}){
-      if(!analyticsStarted)return;
-      gtag("event",name,parameters);
-    }
-
-    try{
-      if(localStorage.getItem("hs_analytics_consent")==="accepted"){
-        enableAnalytics();
-      }
-    }catch(error){}
-  </script>
+  
 
   <!-- ESTILOS -->
 
@@ -459,6 +408,7 @@
 
   </style>
 
+<script src="/assets/js/hs-analytics.js"></script>
 </head>
 
 <body>
@@ -2270,83 +2220,7 @@
 
 <!-- CONSENTIMENTO ANALYTICS -->
 
-<script>
 
-  const cookieNotice =
-    document.getElementById("cookie-notice");
-
-  function savePreference(value){
-
-    try{
-
-      localStorage.setItem(
-        "hs_analytics_consent",
-        value
-      );
-
-    }catch(error){}
-
-  }
-
-  try{
-
-    const preference =
-      localStorage.getItem("hs_analytics_consent");
-
-    cookieNotice.hidden =
-
-      preference==="accepted" ||
-      preference==="rejected";
-
-  }catch(error){
-
-    cookieNotice.hidden = false;
-
-  }
-
-  document.getElementById("accept-analytics")
-    .addEventListener("click",function(){
-
-      savePreference("accepted");
-
-      enableAnalytics();
-
-      cookieNotice.hidden = true;
-
-    });
-
-  document.getElementById("reject-analytics")
-    .addEventListener("click",function(){
-
-      savePreference("rejected");
-
-      analyticsStarted = false;
-
-      window["ga-disable-"+measurementId] = true;
-
-      ["_ga","_ga_0TQ9LZE13V"].forEach(function(name){
-
-        document.cookie =
-          name+"=; Max-Age=0; path=/";
-
-        document.cookie =
-          name+"=; Max-Age=0; path=/; domain="+
-          location.hostname;
-
-      });
-
-      cookieNotice.hidden = true;
-
-    });
-
-  document.getElementById("cookie-settings")
-    .addEventListener("click",function(){
-
-      cookieNotice.hidden = false;
-
-    });
-
-</script>
 
 <!-- EVENTOS COMERCIAIS -->
 
