@@ -368,6 +368,10 @@
 
   
 <script src="/assets/js/hs-analytics.js"></script>
+<script>const propertyReference="126981026-3";
+const propertyTitle="T1 Aqueduto Vila do Conde - Fração 3";
+const propertyUrl="https://hugocgsilva.github.io/imoveis/t1-aqueduto-fracao-3.html";
+const videoId="x_d9kc0hA_k";</script>
 </head>
 
 <body>
@@ -1307,26 +1311,7 @@
 
 <!-- EVENTOS COMERCIAIS -->
 
-<script>
-  document.addEventListener("click",function(event){
 
-    const link=event.target.closest("a[data-track]");
-
-    if(!link)return;
-
-    const parameters={
-      event_category:"property_listing",
-      event_label:link.textContent.trim()
-    };
-
-    if(link.dataset.track.startsWith("property_video")){
-      parameters.video_id=videoId;
-      parameters.video_type="presentation";
-    }
-
-    trackEvent(link.dataset.track,parameters);
-  });
-</script>
 
 </body>
 </html>
