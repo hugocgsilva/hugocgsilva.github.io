@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /_templates/
+Disallow: /scripts/
+Disallow: /tests/
+Disallow: /data/
 
 Sitemap: https://hugocgsilva.github.io/sitemap.xml

@@ -1,8 +1,9 @@
+/* Generated from data/properties.json by node scripts/build.mjs. */
 window.HS_PROPERTIES = [
   {
     "slug": "apartamento-terraco-vila-do-conde-1037470",
     "reference": "1037470",
-    "price": 245000,
+    "price": 249500,
     "type": "apartment",
     "typology": "T2",
     "mode": "sale",

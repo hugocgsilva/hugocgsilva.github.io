@@ -219,3 +219,6 @@ p{margin:0 0 16px}
   .brand-iad-copy span{font-size:.80rem}
   .hero-iad-corner{width:92px;top:15px;right:15px}
 }
+
+/* Shared accessibility and narrow-screen safeguards. */
+[hidden]{display:none!important}.main-nav{flex-wrap:wrap}.btn{white-space:normal;overflow-wrap:anywhere}input,select,textarea{max-width:100%}.cookie-notice{max-height:calc(100vh - 32px);overflow:auto}.container,.card,.grid-2>*{min-width:0}.final-footer a{overflow-wrap:anywhere}
