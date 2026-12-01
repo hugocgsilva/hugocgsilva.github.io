@@ -129,54 +129,7 @@
 
   <!-- GOOGLE ANALYTICS: CARREGAMENTO MEDIANTE CONSENTIMENTO -->
 
-  <script>
-
-    window.dataLayer = window.dataLayer || [];
-
-    function gtag() {
-      dataLayer.push(arguments);
-    }
-
-    let analyticsStarted = false;
-
-    function enableAnalytics() {
-
-      if (analyticsStarted) return;
-
-      analyticsStarted = true;
-
-      gtag("js", new Date());
-
-      gtag("config", "G-0TQ9LZE13V");
-
-      const script = document.createElement("script");
-
-      script.async = true;
-
-      script.src =
-        "https://www.googletagmanager.com/gtag/js?id=G-0TQ9LZE13V";
-
-      document.head.appendChild(script);
-
-    }
-
-    try {
-
-      if (
-        localStorage.getItem("hs_analytics_consent") === "accepted"
-      ) {
-
-        enableAnalytics();
-
-      }
-
-    } catch (error) {
-
-      // A página continua funcional sem armazenamento local.
-
-    }
-
-  </script>
+  
 
   <!-- ESTILOS ESPECÍFICOS -->
 
@@ -435,6 +388,7 @@
 
   </style>
 
+<script src="/assets/js/hs-analytics.js"></script>
 </head>
 
 <body>
@@ -3552,89 +3506,7 @@
 
 <!-- GESTÃO DO CONSENTIMENTO -->
 
-<script>
 
-  const cookieNotice =
-    document.getElementById("cookie-notice");
-
-  function saveAnalyticsPreference(value) {
-
-    try {
-
-      localStorage.setItem(
-        "hs_analytics_consent",
-        value
-      );
-
-    } catch (error) {
-
-      // Sem armazenamento, a preferência
-      // aplica-se apenas à visita atual.
-
-    }
-
-  }
-
-
-  try {
-
-    const preference =
-      localStorage.getItem("hs_analytics_consent");
-
-    cookieNotice.hidden =
-
-      preference === "accepted" ||
-      preference === "rejected";
-
-  } catch (error) {
-
-    cookieNotice.hidden = false;
-
-  }
-
-
-  document.getElementById("accept-analytics")
-    .addEventListener("click", function() {
-
-      saveAnalyticsPreference("accepted");
-
-      window["ga-disable-G-0TQ9LZE13V"] = false;
-
-      enableAnalytics();
-
-      cookieNotice.hidden = true;
-
-    });
-
-
-  document.getElementById("reject-analytics")
-    .addEventListener("click", function() {
-
-      saveAnalyticsPreference("rejected");
-
-      window["ga-disable-G-0TQ9LZE13V"] = true;
-
-      analyticsStarted = false;
-
-      document.cookie =
-        "_ga=; Max-Age=0; path=/";
-
-      document.cookie =
-        "_ga_0TQ9LZE13V=; Max-Age=0; path=/";
-
-      cookieNotice.hidden = true;
-
-    });
-
-
-  document.getElementById("cookie-settings")
-    .addEventListener("click", function() {
-
-      cookieNotice.hidden = false;
-
-    });
-
-</script>
 
 <!-- GOOGLE ANALYTICS - EVENTOS -->
 
