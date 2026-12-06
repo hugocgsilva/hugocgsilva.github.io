@@ -3,7 +3,7 @@ window.HS_PROPERTIES = [
   {
     "slug": "apartamento-terraco-vila-do-conde-1037470",
     "reference": "1037470",
-    "price": 249500,
+    "price": 239000,
     "type": "apartment",
     "typology": "T2",
     "mode": "sale",
